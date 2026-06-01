@@ -1,0 +1,4 @@
+<resources>
+    <style name="Base.Theme.Lab13" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.Lab13" parent="Base.Theme.Lab13" />
+</resources>
