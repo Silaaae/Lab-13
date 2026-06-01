@@ -61,3 +61,6 @@ CREATE TABLE position (
 ## Aperçu
 
 > Les captures ci-dessous montrent l'affichage des coordonnées GPS et les marqueurs sur la carte OSM.
+> <img width="352" height="708" alt="image" src="https://github.com/user-attachments/assets/fb367c32-15d4-441c-9cba-e9417ba53428" />
+
+<img width="338" height="702" alt="image" src="https://github.com/user-attachments/assets/3172174a-f89e-4fdc-aa6b-8c784b46220d" />
